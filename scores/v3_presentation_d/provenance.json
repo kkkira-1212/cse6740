@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "CLIP": "f99c4769e4683d79ee815bb2e8ddc9a8152121cd",
+    "references": "84ef73372c124097a58a604b9447b6e63a4e8b9d"
+  },
+  "pair_hashes": {
+    "val": "14814aa6bba905c07377a929c44e7d28b76893497c9c59eb86b8b6a9da334003",
+    "test": "14814aa6bba905c07377a929c44e7d28b76893497c9c59eb86b8b6a9da334003",
+    "ood_near": "de18418821a796f32befa99355d3af12cc7411f725576c5e80d506d284d4904c",
+    "ood_far": "de18418821a796f32befa99355d3af12cc7411f725576c5e80d506d284d4904c"
+  },
+  "models": {
+    "CLIP ZS": 0.28604528,
+    "LoRA 0": 0.36369967,
+    "LoRA 1": 0.35778347,
+    "LoRA 2": 0.37085807,
+    "Full 0": 0.41758221,
+    "Full 1": 0.42112321,
+    "Full 2": 0.47414356,
+    "BLIP ZS": 0.26430228,
+    "SigLIP ZS": 0.04772732,
+    "ALIGN ZS": 0.15929934,
+    "Fusion 4 ZS": 0.5080030487804879,
+    "Fusion BLIP + SigLIP": 0.48628048780487804,
+    "Fusion 3 LoRA seeds": 0.4966971544715448
+  },
+  "fusion_members": {
+    "Fusion 4 ZS": [
+      "CLIP ZS",
+      "BLIP ZS",
+      "SigLIP ZS",
+      "ALIGN ZS"
+    ],
+    "Fusion BLIP + SigLIP": [
+      "BLIP ZS",
+      "SigLIP ZS"
+    ],
+    "Fusion 3 LoRA seeds": [
+      "LoRA 0",
+      "LoRA 1",
+      "LoRA 2"
+    ]
+  },
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 0,
+  "rows": {
+    "slice_metrics": 156,
+    "paired_deltas": 756,
+    "model_agreement": 12,
+    "operating_curve": 420
+  }
+}
