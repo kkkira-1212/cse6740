@@ -10,6 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src' / 'data' / 'Amazon2023' / 'ConfusingAmazon'))
 
 import generate_confusion_edits as generator
+import run_flux3_edit as flux_runner
+import run_flux3_batch as batch_runner
+from types import SimpleNamespace
 
 
 def make_rows():
@@ -91,6 +94,28 @@ class NormalizeTests(unittest.TestCase):
         clean = generator.normalize_payload(payload)
         self.assertNotIn('why_confusable', clean['confusion_points'][0])
 
+    def test_rejects_quantity_and_size_points(self):
+        self.assertNotIn('quantity', generator.ATTRIBUTE_TYPES)
+        self.assertNotIn('size_proportion', generator.ATTRIBUTE_TYPES)
+        quantity = dict(point(1), attribute_type='quantity')
+        size = dict(point(2), attribute_type='size_proportion')
+        valid = point(3)
+        payload = {
+            'product': 'chair',
+            'title_attributes': {},
+            'key_tokens': [],
+            'confusion_points': [quantity, size, valid],
+        }
+        clean = generator.normalize_payload(payload)
+        self.assertEqual([item['point'] for item in clean['confusion_points']], ['point 3'])
+        with self.assertRaises(ValueError):
+            generator.normalize_payload({
+                'product': 'chair',
+                'title_attributes': {},
+                'key_tokens': [],
+                'confusion_points': [quantity, size],
+            })
+
     def test_rejects_empty_points(self):
         with self.assertRaises(ValueError):
             generator.normalize_payload({'confusion_points': []})
@@ -137,6 +162,65 @@ class OutputTests(unittest.TestCase):
             generator.write_csv(path, ['a', 'b'], [{'a': '1', 'b': '2'}])
             with open(path, encoding='utf-8', newline='') as handle:
                 self.assertEqual(list(csv.DictReader(handle)), [{'a': '1', 'b': '2'}])
+
+
+class FluxRunnerTests(unittest.TestCase):
+    def args(self, upsampler='off'):
+        return SimpleNamespace(
+            image_name='test.jpg', unet='unet.safetensors', clip='clip.safetensors',
+            vae='vae.safetensors', batch_size=1, seed=1, steps=16, cfg=1.0,
+            sampler='euler', scheduler='simple', filename_prefix='test',
+            upsampler=upsampler, upsampler_model='up.safetensors', alpha=16.0,
+            reference_megapixels=1.0, upsampler_max_length=3584,
+            upsampler_temperature=1.0, upsampler_top_k=1, upsampler_top_p=0.95,
+            upsampler_min_p=0.0, upsampler_repetition_penalty=1.0, upsampler_seed=2,
+        )
+
+    def constants(self):
+        return {'system_prompt': 'sys', 'plain_request_template': 'Request: {a}'}
+
+    def test_match_input_dims(self):
+        self.assertEqual(flux_runner.match_input_dims(480, 498, 1.0), (1008, 1040))
+
+    def test_core_graph(self):
+        prompt = flux_runner.build_api_prompt(self.args(), (1024, 1024), 'edit it', self.constants())
+        self.assertNotIn('21', prompt)
+        self.assertEqual(prompt['5']['inputs']['text'], 'edit it')
+        self.assertEqual(prompt['8']['inputs']['resolution.megapixels'], 1.0)
+        self.assertEqual(prompt['8']['inputs']['images.image0'], ['1', 0])
+        self.assertEqual(prompt['11']['inputs']['steps'], 16)
+        self.assertEqual(prompt['11']['inputs']['cfg'], 1.0)
+
+    def test_upsampler_graph(self):
+        prompt = flux_runner.build_api_prompt(self.args('on'), (1024, 1024), 'edit it', self.constants())
+        self.assertEqual(prompt['5']['inputs']['text'], ['21', 0])
+        self.assertEqual(prompt['21']['inputs']['prompt'], 'Request: edit it')
+        self.assertEqual(prompt['21']['inputs']['sampling_mode.temperature'], 1.0)
+        self.assertEqual(prompt['21']['inputs']['system_prompt'], 'sys')
+        self.assertIn('22', prompt)
+
+
+class BatchRunnerTests(unittest.TestCase):
+    def test_slugify(self):
+        self.assertEqual(batch_runner.slugify('19"x30" size/proportion'), '19-x30-size-proportion')
+        self.assertEqual(batch_runner.slugify('HOMES: Inside + Out branding'), 'homes-inside-out-branding')
+
+    def test_load_tasks_flattens_and_names(self):
+        plan = {
+            'item_id': 'B000000001', 'product_type': 'CHAIR', 'title': 'A chair',
+            'key_tokens': ['Grey'], 'image_path': 'chair/aa/B000000001.jpg',
+            'confusion_points': [point(1), point(2)],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            plans = Path(tmp) / 'edit_plans.jsonl'
+            plans.write_text(json.dumps(plan) + '\n', encoding='utf-8')
+            tasks = batch_runner.load_tasks(plans, Path(tmp) / 'images')
+            self.assertEqual(len(tasks), 2)
+            self.assertEqual([task['stem'] for task in tasks], ['01_point-1', '02_point-2'])
+            self.assertEqual(tasks[0]['prompt'], 'edit instruction 1')
+
+    def test_manifest_includes_prompt(self):
+        self.assertIn('prompt', batch_runner.MANIFEST_FIELDS)
 
 
 if __name__ == '__main__':
