@@ -1,5 +1,10 @@
 # Documentation
 
+## Presentation evidence
+
+- [V3 presentation direction D](v3_presentation_direction_d.md): narrative, evidence,
+  Q&A boundaries and reproducible training-free diagnostics.
+
 ## Current data handoff
 
 - [Final evaluation handoff](final_evaluation_handoff.md): adoption evidence,
