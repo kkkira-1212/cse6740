@@ -29,3 +29,6 @@ Modules:
 - `build_amr_items.py` — deterministic hash top-K filter and source tables.
 - `download_amr_images.py` — throttled, retrying, resumable image downloader.
 - `verify_amr.py` — structural and hash verification.
+- `ConfusingAmazon/` — title-only DeepSeek stage that extracts confusion
+  points and writes one image-edit instruction per point (pilot:
+  `data/processed/amr-home-v1/ConfusingAmazon/pilot/`).
