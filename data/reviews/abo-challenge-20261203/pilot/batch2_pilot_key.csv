@@ -1,0 +1,13 @@
+review_id,pair_id,group_id,perturbation,proposed_label,abo_image_path
+B2-01,B07HSGP6C5_original,home_d0198f20166bfb80,count,1,e5/e5767b25.jpg
+B2-02,B07QHL8W81_edited,home_b62ef9db7aa34bdf,count,0,de/de2fcb47.jpg
+B2-03,B07B8JXS7N_edited,home_61cfc9136d91caa9,shape,0,b3/b386666b.jpg
+B2-04,B073P1WWTQ_original,home_1fb1af49be96285f,color,1,6b/6b02c45a.jpg
+B2-05,B07QC8CGK5_edited,home_4403858197c80a36,color,0,17/17baafd0.jpg
+B2-06,B07B8NSY3Z_original,home_ebd62042f2b3f272,shape,1,f6/f61b93c0.jpg
+B2-07,B07HSGP6C5_edited,home_d0198f20166bfb80,count,0,e5/e5767b25.jpg
+B2-08,B07QHL8W81_original,home_b62ef9db7aa34bdf,count,1,de/de2fcb47.jpg
+B2-09,B07B8JXS7N_original,home_61cfc9136d91caa9,shape,1,b3/b386666b.jpg
+B2-10,B073P1WWTQ_edited,home_1fb1af49be96285f,color,0,6b/6b02c45a.jpg
+B2-11,B07QC8CGK5_original,home_4403858197c80a36,color,1,17/17baafd0.jpg
+B2-12,B07B8NSY3Z_edited,home_ebd62042f2b3f272,shape,0,f6/f61b93c0.jpg

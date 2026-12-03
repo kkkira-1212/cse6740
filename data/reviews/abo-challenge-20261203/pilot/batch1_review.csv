@@ -1,0 +1,11 @@
+reviewer,review_id,pair_id,group_id,title,decision,visible_evidence
+Kira,P09,B078JGYJTG_edited,home_09b7255f05bc105d,"Amazon Brand – Stone & Beam Modern Ceramic Home Decor Flower Vase - 11.75 Inch, Coral Black Tan",mismatch,
+Kira,P08,B07QHL59FH_original,home_95732b278477ce29,"Amazon Brand – Rivet Rustic Cross-Patterned Stoneware Planter, 8.85""H, White and Gray",match,
+Kira,P04,B07B8NZMZF_edited,home_a8c3ae49ff07522b,"Amazon Brand – Stone & Beam Vintage Farmhouse Style Decorative Metal Wall Clock - 32 Inches, White",mismatch,
+Kira,P06,B075YLKBB9_edited,home_5ce7fa9bd563b92c,"Amazon Brand – Stone & Beam Modern Rustic Blue Barn Photo - 18 x 22 Inch Frame, Rustic Brown",mismatch,
+Kira,P02,B075HWDT2Z_edited,home_03d072ffec3ef46e,"Amazon Brand – Rivet Modern Geometric Pattern Decorative Stoneware Vase, Large Centerpiece, 12.25""H, Black",mismatch,
+Kira,P03,B078JGYJTG_original,home_09b7255f05bc105d,"Amazon Brand – Stone & Beam Modern Ceramic Home Decor Flower Vase - 11.75 Inch, Coral White Tan",match,
+Kira,P10,B07QHL59FH_edited,home_95732b278477ce29,"Amazon Brand – Rivet Rustic Cross-Patterned Stoneware Planter, 8.85""H, Black and Gray",mismatch,
+Kira,P07,B07B8NZMZF_original,home_a8c3ae49ff07522b,"Amazon Brand – Stone & Beam Vintage Farmhouse Style Decorative Metal Wall Clock - 32 Inches, Black",match,
+Kira,P05,B075YLKBB9_original,home_5ce7fa9bd563b92c,"Amazon Brand – Stone & Beam Modern Rustic Red Barn Photo - 18 x 22 Inch Frame, Rustic Brown",match,
+Kira,P01,B075HWDT2Z_original,home_03d072ffec3ef46e,"Amazon Brand – Rivet Modern Geometric Pattern Decorative Stoneware Vase, Large Centerpiece, 12.25""H, White",match,
