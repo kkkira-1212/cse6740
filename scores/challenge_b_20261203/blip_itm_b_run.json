@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "model": "blip_itm_b",
+  "hf_id": "Salesforce/blip-itm-base-coco",
+  "revision": "bed8ad38cb2d04a5a4bdf2d071b3c3c0a4aa724c",
+  "threshold": 0.26430228,
+  "validation_replay_max_abs_error": 2.8624847412395127e-06,
+  "validation_replay_mean_abs_error": 1.0234911692784281e-07,
+  "validation_replay_passed": true,
+  "tolerance": 5e-05,
+  "torch": "2.15.0",
+  "transformers": "4.57.6",
+  "device": "mps",
+  "pairs_sha256": "e2eb4dccffc8a10e289161d69f348fe0a38696a125411e51befdfe958375ae7c",
+  "scores_sha256": "9df6fe5193e50a112de5a4da4b861de406312cb24eb639c442296defd8134eef",
+  "n_pairs": 194,
+  "elapsed_seconds": 107.42560637499992
+}

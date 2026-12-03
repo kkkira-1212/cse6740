@@ -1,0 +1,70 @@
+{
+  "status": "FROZEN_BEFORE_CHALLENGE_MODEL_SCORING",
+  "date": "2026-12-03",
+  "repo_commit": "f99c4769e4683d79ee815bb2e8ddc9a8152121cd",
+  "source_pairs_sha256": "838bc1a6f67fc4bd8025312af340203c0220dd300d7791b3f2d3814239c5c274",
+  "evaluation_pairs_sha256": "e2eb4dccffc8a10e289161d69f348fe0a38696a125411e51befdfe958375ae7c",
+  "anchors": 97,
+  "groups": 96,
+  "pairs": 194,
+  "models": [
+    {
+      "name": "clip_b32",
+      "hf_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "family": "dual",
+      "threshold": 0.28604528,
+      "threshold_origin": "original saved V3 ID-val scores; maximum accuracy, smallest tied threshold",
+      "reference_val_accuracy": 0.8689024390243902,
+      "reference_scores_path": "tmp/challenge_eval_repo/scores/clip_zero_shot_v3_seed0_val.csv",
+      "reference_scores_sha256": "2292473f6a48ab6f592b0679bcd947781d966e0523eb7bedb228f8e287167363",
+      "val_replay_tolerance": 5e-05,
+      "revision_status": "original frozen revision"
+    },
+    {
+      "name": "siglip_b16",
+      "hf_id": "google/siglip-base-patch16-224",
+      "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+      "family": "dual",
+      "threshold": 0.04772732,
+      "threshold_origin": "original saved V3 ID-val scores; maximum accuracy, smallest tied threshold",
+      "reference_val_accuracy": 0.9192073170731707,
+      "reference_scores_path": "tmp/challenge_eval_repo/scores/abo-home-reciprocal-v3-candidate_siglip_b16_val.csv",
+      "reference_scores_sha256": "895e311497ddfca7fed595cf3c7ef457c1ab6cb1a09b10c5acb12c0d1446e99e",
+      "val_replay_tolerance": 5e-05,
+      "revision_status": "resolved before challenge scoring; original metadata revision was unpinned; validation replay required"
+    },
+    {
+      "name": "blip_itm_b",
+      "hf_id": "Salesforce/blip-itm-base-coco",
+      "revision": "bed8ad38cb2d04a5a4bdf2d071b3c3c0a4aa724c",
+      "family": "itm",
+      "threshold": 0.26430228,
+      "threshold_origin": "original saved V3 ID-val scores; maximum accuracy, smallest tied threshold",
+      "reference_val_accuracy": 0.948170731707317,
+      "reference_scores_path": "tmp/challenge_eval_repo/scores/abo-home-reciprocal-v3-candidate_blip_itm_b_val.csv",
+      "reference_scores_sha256": "e430bc5a86fb64841112d6e05db01a8242d54b8b208ce979374fa0ea47755f6a",
+      "val_replay_tolerance": 5e-05,
+      "revision_status": "resolved before challenge scoring; original metadata revision was unpinned; validation replay required"
+    },
+    {
+      "name": "align_b",
+      "hf_id": "kakaobrain/align-base",
+      "revision": "e96a37facc7b1f59090ece82293226b817afd6ba",
+      "family": "dual",
+      "threshold": 0.15929934,
+      "threshold_origin": "original saved V3 ID-val scores; maximum accuracy, smallest tied threshold",
+      "reference_val_accuracy": 0.9176829268292683,
+      "reference_scores_path": "tmp/challenge_eval_repo/scores/abo-home-reciprocal-v3-candidate_align_b_val.csv",
+      "reference_scores_sha256": "ae8b496ee3ca29fd2e7b7d52ca85eb275f3e8401629b32deec932e380f4df852",
+      "val_replay_tolerance": 5e-05,
+      "revision_status": "resolved before challenge scoring; original metadata revision was unpinned; validation replay required"
+    }
+  ],
+  "limitations": [
+    "One human reviewer with self-recheck; independent cross-review not completed.",
+    "Extra product types introduce category shift.",
+    "If validation replay fails, frozen-threshold classification is not considered reproduced; no challenge threshold fitting.",
+    "Fine-tuned weights absent locally and not published in repo releases."
+  ]
+}

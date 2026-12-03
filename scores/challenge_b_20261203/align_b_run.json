@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "model": "align_b",
+  "hf_id": "kakaobrain/align-base",
+  "revision": "e96a37facc7b1f59090ece82293226b817afd6ba",
+  "threshold": 0.15929934,
+  "validation_replay_max_abs_error": 2.4058471678745086e-07,
+  "validation_replay_mean_abs_error": 5.033325154923441e-08,
+  "validation_replay_passed": true,
+  "tolerance": 5e-05,
+  "torch": "2.15.0",
+  "transformers": "4.57.6",
+  "device": "mps",
+  "pairs_sha256": "e2eb4dccffc8a10e289161d69f348fe0a38696a125411e51befdfe958375ae7c",
+  "scores_sha256": "4d5b662bf12255893874c3a000214cec219c335cfac4e89e8ed2e364b740b3d0",
+  "n_pairs": 194,
+  "elapsed_seconds": 50.76503083300486
+}
