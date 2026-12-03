@@ -157,3 +157,17 @@ The 2026-12-03 pilot batch generated 42 images (10 items, 0 failures) in
 420.7 s for 41 tasks, mean 10.2 s per image, peak 11,283–11,728 MiB on the
 12 GB card. Generated images were not visually inspected by the assistant;
 see `pilot_batch/README.md` for the manual-verification index.
+
+## Manual review
+
+`Pruner/prune_review.py` opens a keyboard-driven window for checking every
+generated image against its source. It shows the sidecar's title / point /
+prompt, moves rejected images (with their sidecars) to `pilot_batch/pruned/`,
+and resumes at the last viewed image:
+
+```bash
+python src/data/Amazon2023/ConfusingAmazon/Pruner/prune_review.py
+```
+
+Use `--list` to print the review order without opening a window. See
+`Pruner/README.md` for keys and options.
