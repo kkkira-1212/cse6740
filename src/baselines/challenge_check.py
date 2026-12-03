@@ -21,13 +21,26 @@ from pathlib import Path
 from PIL import Image
 
 REQUIRED = ("pair_id", "image_path", "text", "label", "neg_type")
-ANCHOR_KEYS = ("anchor_item_id", "anchor_group_id", "image_item_id")
+# The challenge candidate table names the mismatch type 'perturbation'.
+ALIASES = {"neg_type": "perturbation"}
+# Ranking compares a negative with the positive of the same candidate/anchor.
+ANCHOR_KEYS = ("candidate_id", "anchor_item_id", "anchor_group_id", "image_item_id")
 ABO_SMALL_URL = "https://amazon-berkeley-objects.s3.amazonaws.com/images/"
 
 
 def read_csv(path):
     with open(path, newline="", encoding="utf-8-sig") as stream:
         return list(csv.DictReader(stream))
+
+
+def read_pairs(path):
+    """Read a pairs table, filling canonical columns from known aliases."""
+    rows = read_csv(path)
+    for row in rows:
+        for name, alias in ALIASES.items():
+            if not row.get(name) and row.get(alias):
+                row[name] = row[alias]
+    return rows
 
 
 def anchor_of(row):
@@ -148,7 +161,7 @@ def main():
     ap.add_argument("--out-md", help="write the summary here as well")
     args = ap.parse_args()
 
-    rows = read_csv(args.pairs)
+    rows = read_pairs(args.pairs)
     errors, warnings = check_schema(rows)
     for w in warnings:
         print("WARNING:", w)
