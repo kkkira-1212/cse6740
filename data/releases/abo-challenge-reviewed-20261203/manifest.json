@@ -1,0 +1,17 @@
+{
+  "status": "annotation_complete_model_exposure_pending",
+  "split": "challenge",
+  "n_pairs": 248,
+  "n_tasks": 124,
+  "n_images": 122,
+  "n_product_groups": 120,
+  "reversed_candidates": [
+    "CB1_049",
+    "CB1_051",
+    "CB1_057"
+  ],
+  "sha256": {
+    "pairs.csv": "a5d3488d5c88fb33748bf681c750af7a42e95ee0726209d6fcea3b0cb424545d",
+    "image_manifest.csv": "066e8194f41773dab9b3a8519043ac1b0384cc4d3de7de4625eb77f331ebe372"
+  }
+}

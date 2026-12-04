@@ -1,0 +1,63 @@
+source,candidate_id,group_id,pair_id,title,source_label,jack_decision,adjudicated_decision,note,decision_origin
+B,CB1_005,challenge_757a33c7dd240531,CB1_005_neg,Round wall shelf with dark gray horizontal shelves and brown mesh backing.,0,mismatch,mismatch,,prior_agreement
+B,CB1_005,challenge_757a33c7dd240531,CB1_005_pos,Round wall shelf with brown horizontal shelves and dark gray mesh backing.,1,mismatch,match,,adjudicated
+B,CB1_012,challenge_bb7c75acc77ceded,CB1_012_pos,Ladder bookcase with brown shelves and dark gray frame.,1,mismatch,match,,adjudicated
+B,CB1_012,challenge_bb7c75acc77ceded,CB1_012_neg,Ladder bookcase with dark gray shelves and brown frame.,0,mismatch,mismatch,,prior_agreement
+B,CB1_033,challenge_3dc1e45747861f8e,CB1_033_pos,"Amazon Brand – Stone & Beam Bridgewater Curved Queen Headboard, 66""W, Spinnsol Iron",1,match,match,,prior_agreement
+B,CB1_033,challenge_3dc1e45747861f8e,CB1_033_neg,"Amazon Brand – Stone & Beam Bridgewater Scalloped Queen Headboard, 71""W, Spinnsol Iron",0,match,mismatch,,adjudicated
+B,CB1_036,challenge_1e9041a99457beb1,CB1_036_pos,"Amazon Brand – Stone & Beam Bridgewater Scalloped King Headboard, 88""W, Lagoon",1,mismatch,mismatch,,adjudicated
+B,CB1_036,challenge_1e9041a99457beb1,CB1_036_neg,"Amazon Brand – Stone & Beam Bridgewater Curved King Headboard, 82""W, Lagoon",0,mismatch,mismatch,,prior_agreement
+B,CB1_040,challenge_fe8b20b5917c2084,CB1_040_neg,"Amazon Brand – Ravenna Home Haraden Modern Scroll-Topped Button-Tufted Queen Headboard, 62""W, Beige",0,match,mismatch,,adjudicated
+B,CB1_040,challenge_fe8b20b5917c2084,CB1_040_pos,"Amazon Brand – Ravenna Home Haraden Modern Scroll-Topped Queen Headboard with Nailhead Trim, 62""W, Beige",1,match,match,,prior_agreement
+B,CB1_042,challenge_d95d907c1f61aefe,CB1_042_neg,"Amazon Brand – Rivet Modern Floating Wall Mounted Shelving Decor - 9 Inch, Natural Wood and Gold",0,match,match,,adjudicated
+B,CB1_042,challenge_d95d907c1f61aefe,CB1_042_pos,"Amazon Brand – Rivet Modern Corner Floating Triangle 5 Shelf Wall Unit Decor - 36 Inch, Natural Wood and Gold",1,match,match,,prior_agreement
+B,CB1_045,challenge_95673aa238f41bdd,CB1_045_pos,"Amazon Brand – Stone & Beam Curved Vintage-Look Wood Frame Wall Mirror - 28-Inch Height, White",1,match,match,,prior_agreement
+B,CB1_045,challenge_95673aa238f41bdd,CB1_045_neg,"Amazon Brand – Stone & Beam Vintage-Look Rectangular Barn Farmhouse Frame White Window Wood Mirror, 32.75 Inch Height, White",0,match,mismatch,,adjudicated
+B,CB1_046,challenge_fcfc22aabcc95e82,CB1_046_pos,"Amazon Brand – Stone & Beam Round Layered Rustic Wood Hanging Wall Mirror Decor, 42 Inch Height, Dark Wood Finish",1,match,match,,prior_agreement
+B,CB1_046,challenge_fcfc22aabcc95e82,CB1_046_neg,"Amazon Brand – Stone & Beam Square Wood Quadrant Hanging Wall Mirror, 15 Inch Height, Dark Wood Finish",0,match,mismatch,,adjudicated
+B,CB1_047,challenge_c012f67c2b610a85,CB1_047_neg,"AmazonBasics Hanging Planter, Square - White/Black",0,mismatch,mismatch,,prior_agreement
+B,CB1_047,challenge_c012f67c2b610a85,CB1_047_pos,"AmazonBasics Hanging Planter, Round - White/Black (2-Pack)",1,mismatch,mismatch,,adjudicated
+B,CB1_049,challenge_614e991cda837d05,CB1_049_pos,"Amazon Brand – Stone & Beam Bridgewater Curved Queen Headboard, 66""W, Fresh Pewter",1,mismatch,mismatch,,adjudicated
+B,CB1_049,challenge_614e991cda837d05,CB1_049_neg,"Amazon Brand – Stone & Beam Bridgewater Scalloped King Headboard, 88""W, Fresh Pewter",0,match,match,,adjudicated
+B,CB1_050,challenge_94c23039670fe183,CB1_050_pos,"Amazon Brand – Stone & Beam Bridgewater Curved Queen Headboard, 66""W, Cream Herringbone",1,uncertain,match,,adjudicated
+B,CB1_050,challenge_94c23039670fe183,CB1_050_neg,"Amazon Brand – Stone & Beam Bridgewater Scalloped King Headboard, 88""W, Cream Herringbone",0,uncertain,mismatch,,adjudicated
+B,CB1_051,challenge_1890023de830bfe3,CB1_051_neg,"Amazon Brand – Stone & Beam Bridgewater Scalloped King Headboard, 88""W, Curious Charcoal",0,match,match,,adjudicated
+B,CB1_051,challenge_1890023de830bfe3,CB1_051_pos,"Amazon Brand – Stone & Beam Bridgewater Curved King Headboard, 82""W, Curious Pearl",1,mismatch,mismatch,,adjudicated
+B,CB1_052,challenge_38e178fd29a6fec9,CB1_052_pos,"Amazon Brand – Stone & Beam Bridgewater Scalloped King Headboard, 88""W, Spinnsol Cocoa",1,mismatch,match,,adjudicated
+B,CB1_052,challenge_38e178fd29a6fec9,CB1_052_neg,"Amazon Brand – Stone & Beam Bridgewater Curved Queen Headboard, 66""W, Spinnsol Cocoa",0,mismatch,mismatch,,prior_agreement
+B,CB1_053,challenge_12bb39f9db42bbba,CB1_053_neg,"Amazon Brand – Rivet Wood and Iron Rectangular Hanging Wall Mirror, 44.25 Inch Height, Brown and Black",0,match,match,,adjudicated
+B,CB1_053,challenge_12bb39f9db42bbba,CB1_053_pos,"Amazon Brand – Stone & Beam Rustic Wood and Iron Barn Door Hanging Wall Mirror Decor, 30 Inch Height, Natural",1,match,match,,prior_agreement
+B,CB1_054,challenge_224adea2725959fd,CB1_054_neg,"Amazon Brand – Stone & Beam Fremont Slatted 2-Door Cabinet, 31.5""W, Ash",0,mismatch,mismatch,,prior_agreement
+B,CB1_054,challenge_224adea2725959fd,CB1_054_pos,"Amazon Brand – Stone & Beam Cabernet Slatted 2-Drawer Cabinet, 23.6""W, Ash",1,mismatch,match,,adjudicated
+B,CB1_057,challenge_484694a86ceb9762,CB1_057_pos,"AmazonBasics Faux-Linen Button Tufted-Upholstered Bed with Curve Design - Strong Wood Slat Support - Easy Assembly - Dark Grey, King",1,mismatch,mismatch,,adjudicated
+B,CB1_057,challenge_484694a86ceb9762,CB1_057_neg,"AmazonBasics Faux-Linen Upholstered Square Stitched Platform Bed - Mattress Foundation - Easy Assembly - Strong Wood Slat Support-Dark Grey, Queen",0,match,match,,adjudicated
+B,CB1_058,challenge_eec72e8af165774c,CB1_058_neg,"Stone & Beam Prudence Tufted Queen Bed, 66""W, Spinnsol Cocoa",0,mismatch,mismatch,,prior_agreement
+B,CB1_058,challenge_eec72e8af165774c,CB1_058_pos,"Stone & Beam Tisbury Nailhead Trim Queen Bed, 66""W, Spinnsol Cocoa",1,mismatch,match,,adjudicated
+B,CB1_059,challenge_e981b425e9d8bb37,CB1_059_neg,"Amazon Brand – Stone & Beam Clifton Modern Upholstered Queen Bedwith Headboard, 68.5""W, Cream",0,match,match,,adjudicated
+B,CB1_059,challenge_e981b425e9d8bb37,CB1_059_pos,"Stone & Beam Clifton Modern Upholstered Queen Bed with Storage Drawers, 69.5""W, Cream",1,match,match,,prior_agreement
+B,CB1_062,challenge_3a7231b6a21fd0c3,CB1_062_pos,Amazon Brand - Solimo Aquilla Engineered Wood Chest of Drawer (Wenge Finish),1,mismatch,match,,adjudicated
+B,CB1_062,challenge_3a7231b6a21fd0c3,CB1_062_neg,Amazon Brand - Solimo Tucana Engineered Wood Chest of Drawers (Walnut Durance Finish),0,mismatch,mismatch,,prior_agreement
+B,CB1_064,challenge_28101cf94722a5b6,CB1_064_neg,"AmazonBasics Floating Shelves with Ledge - 24-Inch, White, 2-Pack",0,match,mismatch,,adjudicated
+B,CB1_064,challenge_28101cf94722a5b6,CB1_064_pos,"AmazonBasics Rounded Corner Shelves - 17-Inch, White, 2-Pack",1,match,match,,prior_agreement
+B,CB1_067,challenge_708dfd6907fdf343,CB1_067_neg,"Stone & Beam Chanton Tufted Upholstered Queen Sleigh Bed with Headboard, 95.5""L, Grey",0,match,uncertain,,adjudicated
+B,CB1_067,challenge_708dfd6907fdf343,CB1_067_pos,"Stone & Beam Bordeaux Tufted Low Wingback Queen Bed with Headboard, 71""W, Grey",1,match,match,,prior_agreement
+B,CB1_069,challenge_408dbcf5830d53a5,CB1_069_neg,"Amazon Brand – Rivet Curved Upholstered Headboard with Nailhead Trim, Queen, 60""W, Charcoal Gray",0,match,mismatch,,adjudicated
+B,CB1_069,challenge_408dbcf5830d53a5,CB1_069_pos,"Amazon Brand – Stone & Beam Bridgewater Curved Queen Headboard, 66""W, Curious Charcoal",1,match,match,,prior_agreement
+B,CB1_072,challenge_34301ca7f71e37a9,CB1_072_pos,"Amazon Brand – Stone & Beam Modern Round Arc Iron Hanging Wall Mirror With Shelf, 30 Inch Height, Dark Bronze",1,match,match,,prior_agreement
+B,CB1_072,challenge_34301ca7f71e37a9,CB1_072_neg,"Amazon Brand – Rivet Modern Wood and Iron Hanging Wall Mirror, 32.25 Inch Height, Brown and Black",0,match,mismatch,,adjudicated
+B,CB1_073,challenge_0f0f32c50b95582d,CB1_073_pos,"Amazon Brand - Rivet Modern Round Hanging Mirror with Shelf, 18"" Diameter, Gold",1,match,match,,prior_agreement
+B,CB1_073,challenge_0f0f32c50b95582d,CB1_073_neg,"Amazon Brand - Rivet Modern Cutout Hanging Mirror, 23""H, Gold",0,match,mismatch,,adjudicated
+B,CB1_074,challenge_9f3eb7f16162ed3b,CB1_074_neg,"Amazon Brand – Rivet Modern Nailhead Upholstered Storage Bench, 58 Inch L, Natural",0,match,mismatch,,adjudicated
+B,CB1_074,challenge_9f3eb7f16162ed3b,CB1_074_pos,"Amazon Brand – Stone & Beam Nori Tufted Storage Bench, 58""L, Natural",1,match,match,,prior_agreement
+B,CB1_080,challenge_8a75c4b64844bf06,CB1_080_neg,AmazonBasics Classic 5-Shelf Open Bookcase Organizer with Solid Rubber Wood Frame - Espresso,0,match,match,,adjudicated
+B,CB1_080,challenge_8a75c4b64844bf06,CB1_080_pos,"AmazonBasics Modern 5-Tier Ladder Bookshelf Organizer with Solid Rubber Wood Frame, Walnut",1,match,match,,prior_agreement
+B,CB1_081,challenge_b0d1889233fae815,CB1_081_pos,"AmazonBasics Gaming Computer Desk with Storage for Controller, Headphone & Speaker - Black",1,match,match,,prior_agreement
+B,CB1_081,challenge_b0d1889233fae815,CB1_081_neg,AmazonBasics Three Piece Corner Gaming Computer Desk - Black with Black Glass,0,match,mismatch,,adjudicated
+B,CB1_089,challenge_2369d85724081e74,CB1_089_pos,"Amazon Brand – Stone & Beam Parson 6-Drawer Wood Bedroom Dresser, 60""W, Natural",1,match,match,,prior_agreement
+B,CB1_089,challenge_2369d85724081e74,CB1_089_neg,"Amazon Brand – Stone & Beam Parson Chest of Drawers, 38""W, Natural",0,match,match,,adjudicated
+B,CB1_092,challenge_8341d6e947b93232,CB1_092_neg,"Amazon Brand – Rivet Modern Chest of Drawers with Diamond Pattern 17.3""W, Walnut &amp; Gray Wash",0,match,mismatch,,adjudicated
+B,CB1_092,challenge_8341d6e947b93232,CB1_092_pos,"Amazon Brand – Stone & Beam Rylee Modern Acacia Wood 5-Drawer Bedroom Chest, 39.4""W, Gray-Wash Acacia",1,mismatch,mismatch,,adjudicated
+B,CB1_096,challenge_61cfc9136d91caa9,CB1_096_pos,"Amazon Brand – Rivet Modern Metal Wall Mounted Hexagon Tealight Candle Holder Decor - 11.5""H, Gold",1,match,match,,prior_agreement
+B,CB1_096,challenge_61cfc9136d91caa9,CB1_096_neg,"Amazon Brand – Rivet Modern Glass Diamond Candle Holder Lantern Terrarium Decor - 6.89 Inch, Gold-Finished Trim",0,match,mismatch,,adjudicated
+B,CB1_099,challenge_c00a0d351bf754f5,CB1_099_pos,"2L Lifestyle Hyder Wood Shelf Bookcase Tall, Brown",1,mismatch,match,,adjudicated
+B,CB1_099,challenge_c00a0d351bf754f5,CB1_099_neg,"Amazon Brand – Stone & Beam Bryson Tall Narrow 3-Drawer Bookcase, 19.7""W, Wood",0,mismatch,mismatch,,prior_agreement

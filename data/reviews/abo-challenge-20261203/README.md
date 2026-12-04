@@ -1,6 +1,6 @@
 # December image–title challenge candidates
 
-This snapshot hands off the independently reviewable candidates. The third-review export and adjudicated test list are pending incorporation. Keep this evaluation separate from the frozen V3 benchmark. Training, checkpoint selection and threshold selection use the existing ID splits.
+This snapshot hands off the independently reviewable candidates. Jack’s independent export and the final adjudication are in [adjudication](adjudication/). Use the [reviewed scoring snapshot](../../releases/abo-challenge-reviewed-20261203/) for inference. Keep this evaluation separate from the frozen V3 benchmark. Training, checkpoint selection and threshold selection use the existing ID splits.
 
 | Source | Construction | Retained after source review | Pairs |
 |---|---|---:|---:|
