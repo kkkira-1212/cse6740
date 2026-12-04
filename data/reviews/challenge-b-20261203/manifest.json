@@ -1,0 +1,60 @@
+{
+  "dataset_version": "challenge-B-human-review-v2",
+  "status": "B_SUBSET_REVIEWED_BY_SEAN_AND_SELF_RECHECKED_INDEPENDENT_REVIEW_PENDING",
+  "date": "2026-12-03",
+  "pairs_csv": "data/reviews/challenge-b-20261203/pairs.csv",
+  "pairs_sha256": "e2eb4dccffc8a10e289161d69f348fe0a38696a125411e51befdfe958375ae7c",
+  "candidate_count": 100,
+  "retained_anchors": 97,
+  "retained_heuristic_groups": 96,
+  "retained_pairs": 194,
+  "counts": {
+    "B_binding_swap": 31,
+    "B_same_type_real_title": 66
+  },
+  "excluded": [
+    "CB1_034",
+    "CB1_038",
+    "CB1_056"
+  ],
+  "direction_corrected": [
+    "CB1_040",
+    "CB1_049",
+    "CB1_051"
+  ],
+  "reviewer": "Sean",
+  "source_repo_commit": "f99c4769e4683d79ee815bb2e8ddc9a8152121cd",
+  "team_update": {
+    "source": "user-reported in chat, 2026-12-03",
+    "A_B_merged_and_deduplicated": true,
+    "combined_products_approximate": 270,
+    "another_reviewer_assigned": true,
+    "combined_table_received_here": false,
+    "independent_review_completion_verified": false
+  },
+  "limitations": [
+    "This is the 97-anchor B subset, not the approximately 270-product merged team challenge.",
+    "97 anchors form 96 heuristic groups; grouping is not proof of complete near-duplicate independence.",
+    "One reviewer plus self-recheck; no independent second review is recorded in these files.",
+    "New product subtypes and authored binding descriptions confound a pure difficulty-only interpretation.",
+    "No challenge-score-driven relabeling or exclusion was performed.",
+    "B_binding_swap is not old reciprocal N3 and has no reciprocal-exchange provenance."
+  ],
+  "files_sha256": {
+    "README.md": "c04038d2fb5f17e337b02d1258e7c8434a755c9fd35daf19de1164d004f74927",
+    "abo_metadata_hashes.json": "117f003dbf1de43f53d54629a997bf3926b66369339e635894b3d04bb1665962",
+    "accepted_candidates.csv": "7e0c30c211dfc71f81a75df1f5c7b052afb50ce3d9e92aba95932f90c1e02634",
+    "candidates.csv": "839296364f2de6d2e8494fc14849d6716bd809fb69d534ba06a7465c22237f40",
+    "direction_corrections.csv": "b9a28931306633b7e768ce7c321c32eff4976cbe677d8d6907e2ac444eb7cbae",
+    "excluded_candidates.csv": "0e57b9ad8c36a15833d3502dcf1eb362205a5baa537a0bff3ca59a048b69675d",
+    "image_manifest.csv": "a879b619f2fc5583166eaaec6b6bfc0c2594afa021890ccbc7949a633a0aaf78",
+    "pairs.csv": "e2eb4dccffc8a10e289161d69f348fe0a38696a125411e51befdfe958375ae7c",
+    "reference_val_scores/abo-home-reciprocal-v3-candidate_align_b_val.csv": "ae8b496ee3ca29fd2e7b7d52ca85eb275f3e8401629b32deec932e380f4df852",
+    "reference_val_scores/abo-home-reciprocal-v3-candidate_blip_itm_b_val.csv": "e430bc5a86fb64841112d6e05db01a8242d54b8b208ce979374fa0ea47755f6a",
+    "reference_val_scores/abo-home-reciprocal-v3-candidate_siglip_b16_val.csv": "895e311497ddfca7fed595cf3c7ef457c1ab6cb1a09b10c5acb12c0d1446e99e",
+    "reference_val_scores/clip_zero_shot_v3_seed0_val.csv": "2292473f6a48ab6f592b0679bcd947781d966e0523eb7bedb228f8e287167363",
+    "review_changes.csv": "0815e47b0aca154b42ac1c5619169b3bc05075ee2798b5e0ff2a66e4ff2eaa45",
+    "review_initial.csv": "d6ff527bb1ce70c5c9eaeef3dd36e033b98b70f7faa614a2bfb611f88427e43b",
+    "review_rechecked.csv": "8696889036b672bc2b7dbcf3cedb05352099b078f464d37323f214abd69c3a2d"
+  }
+}

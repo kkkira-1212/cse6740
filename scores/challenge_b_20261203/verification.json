@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "score_files": 4,
+  "score_rows_per_model": 194,
+  "val_replay_rows_per_model": 656,
+  "all_val_replays_within_tolerance": true,
+  "source_text_image_label_group_unchanged": true,
+  "all_score_ids_complete_unique": true,
+  "summary_point_metrics_match_repository_evaluator": true,
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 0,
+  "group_count": 96
+}
