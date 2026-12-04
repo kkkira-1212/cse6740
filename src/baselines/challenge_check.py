@@ -101,7 +101,13 @@ def fetch_abo(rel, root):
 
 def check_images(rows, root, fetch):
     paths = sorted({r["image_path"] for r in rows})
-    missing = [p for p in paths if not (Path(root) / p).is_file()]
+    root = Path(root).resolve()
+    unsafe = {p: "image path outside image root" for p in paths
+              if Path(p).is_absolute() or ".." in Path(p).parts
+              or not (root / p).resolve().is_relative_to(root)}
+    if unsafe:
+        return len(paths), list(unsafe), unsafe
+    missing = [p for p in paths if not (root / p).is_file()]
     failures = {}
     if missing and fetch:
         for rel in missing:
