@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "model": "siglip_b16",
+  "hf_id": "google/siglip-base-patch16-224",
+  "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+  "threshold": 0.04772732,
+  "validation_replay_max_abs_error": 4.5023487091344627e-07,
+  "validation_replay_mean_abs_error": 8.123762300474681e-08,
+  "validation_replay_passed": true,
+  "tolerance": 5e-05,
+  "torch": "2.15.0",
+  "transformers": "4.57.6",
+  "device": "mps",
+  "pairs_sha256": "e2eb4dccffc8a10e289161d69f348fe0a38696a125411e51befdfe958375ae7c",
+  "scores_sha256": "f348935ded03e03e9336bf6a96298c56c10d9f5d74618e2f5a20696d1da7ca68",
+  "n_pairs": 194,
+  "elapsed_seconds": 66.72129487499478
+}

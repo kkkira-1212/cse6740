@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "model": "clip_b32",
+  "hf_id": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "threshold": 0.28604528,
+  "validation_replay_max_abs_error": 6.116119383170471e-08,
+  "validation_replay_mean_abs_error": 2.775562187456902e-09,
+  "validation_replay_passed": true,
+  "tolerance": 5e-05,
+  "torch": "2.15.0",
+  "transformers": "4.57.6",
+  "device": "mps",
+  "pairs_sha256": "e2eb4dccffc8a10e289161d69f348fe0a38696a125411e51befdfe958375ae7c",
+  "scores_sha256": "eadc8ac8993933aaa2b0dcbcb8aa8ba482b94cba2c7b6c60572b4b30cc5505dc",
+  "n_pairs": 194,
+  "elapsed_seconds": 34.512016541004414
+}

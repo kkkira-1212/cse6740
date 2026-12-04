@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-03",
+  "user_scope": "Only four zero-shot models: CLIP, BLIP, SigLIP, ALIGN. Fine-tuned models explicitly out of scope.",
+  "data_scope": "194 reviewed pairs, 97 image anchors, 96 heuristic product clusters. No rows removed after scoring."
+}

@@ -1,0 +1,628 @@
+{
+  "tool": "src/eval/eval.py",
+  "pair_layout": "fixed_image_v2",
+  "pairs_csv": "/Users/yichi/.codex/.chatgpt-projects/g-p-6aaadfc58cac81919e104ae6674aa1d9/output/challenge_B_evaluation_20261203/pairs_evaluation.csv",
+  "scores_csv": "/Users/yichi/.codex/.chatgpt-projects/g-p-6aaadfc58cac81919e104ae6674aa1d9/output/challenge_B_evaluation_20261203/scores/align_b.csv",
+  "selection_split": "fixed",
+  "objective": "fixed",
+  "rule": "score >= threshold",
+  "tie_break": null,
+  "threshold": 0.15929934,
+  "test_splits": [
+    "challenge_B"
+  ],
+  "input_sha256": {
+    "/Users/yichi/.codex/.chatgpt-projects/g-p-6aaadfc58cac81919e104ae6674aa1d9/output/challenge_B_evaluation_20261203/pairs_evaluation.csv": "e2eb4dccffc8a10e289161d69f348fe0a38696a125411e51befdfe958375ae7c",
+    "/Users/yichi/.codex/.chatgpt-projects/g-p-6aaadfc58cac81919e104ae6674aa1d9/output/challenge_B_evaluation_20261203/scores/align_b.csv": "4d5b662bf12255893874c3a000214cec219c335cfac4e89e8ed2e364b740b3d0"
+  },
+  "n_pairs": {
+    "before_exclusions": 194,
+    "after_exclusions": 194,
+    "n_scores": 194,
+    "val": 0,
+    "val_scored": 0,
+    "test": 194,
+    "test_scored": 194,
+    "by_test_split": {
+      "challenge_B": 194
+    }
+  },
+  "exclusions": {
+    "cross_split_image_paths": {},
+    "drop_cross_split_images": false,
+    "dropped": {},
+    "dropped_by_split": {},
+    "exclude_pair_list": null,
+    "unknown_excluded_pair_ids": []
+  },
+  "bootstrap": {
+    "n_resamples": 1000,
+    "cluster": "image_anchor_group",
+    "seed": 0,
+    "overall": {
+      "accuracy": {
+        "low": 0.5515463917525774,
+        "high": 0.6275510204081632,
+        "valid_resamples": 1000
+      },
+      "auc": {
+        "low": 0.6638829385317592,
+        "high": 0.7674719518947396,
+        "valid_resamples": 1000
+      },
+      "positive_recall": {
+        "low": 0.9375,
+        "high": 1.0,
+        "valid_resamples": 1000
+      },
+      "negative_recall": {
+        "low": 0.125,
+        "high": 0.2916666666666667,
+        "valid_resamples": 1000
+      },
+      "balanced_accuracy": {
+        "low": 0.5515463917525774,
+        "high": 0.6275510204081632,
+        "valid_resamples": 1000
+      }
+    },
+    "by_split": {
+      "challenge_B": {
+        "accuracy": {
+          "low": 0.5515463917525774,
+          "high": 0.6275510204081632,
+          "valid_resamples": 1000
+        },
+        "auc": {
+          "low": 0.6638829385317592,
+          "high": 0.7674719518947396,
+          "valid_resamples": 1000
+        },
+        "positive_recall": {
+          "low": 0.9375,
+          "high": 1.0,
+          "valid_resamples": 1000
+        },
+        "negative_recall": {
+          "low": 0.125,
+          "high": 0.2916666666666667,
+          "valid_resamples": 1000
+        },
+        "balanced_accuracy": {
+          "low": 0.5515463917525774,
+          "high": 0.6275510204081632,
+          "valid_resamples": 1000
+        }
+      }
+    }
+  },
+  "val": null,
+  "test": {
+    "n": 194,
+    "n_pos": 97,
+    "n_neg": 97,
+    "accuracy": 0.5876288659793815,
+    "auc": 0.7117653310660007,
+    "positive_recall": 0.9690721649484536,
+    "negative_recall": 0.20618556701030927,
+    "balanced_accuracy": 0.5876288659793815,
+    "negatives_by_type": {
+      "B_binding_swap": {
+        "n": 31,
+        "recall": 0.0
+      },
+      "B_same_type_real_title": {
+        "n": 66,
+        "recall": 0.30303030303030304
+      }
+    }
+  },
+  "test_by_split": {
+    "challenge_B": {
+      "n": 194,
+      "n_pos": 97,
+      "n_neg": 97,
+      "accuracy": 0.5876288659793815,
+      "auc": 0.7117653310660007,
+      "positive_recall": 0.9690721649484536,
+      "negative_recall": 0.20618556701030927,
+      "balanced_accuracy": 0.5876288659793815,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 31,
+          "recall": 0.0
+        },
+        "B_same_type_real_title": {
+          "n": 66,
+          "recall": 0.30303030303030304
+        }
+      }
+    }
+  },
+  "groups": [
+    {
+      "dimension": "overall",
+      "value": "all",
+      "n": 194,
+      "n_pos": 97,
+      "n_neg": 97,
+      "accuracy": 0.5876288659793815,
+      "auc": 0.7117653310660007,
+      "positive_recall": 0.9690721649484536,
+      "negative_recall": 0.20618556701030927,
+      "balanced_accuracy": 0.5876288659793815,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 31,
+          "recall": 0.0
+        },
+        "B_same_type_real_title": {
+          "n": 66,
+          "recall": 0.30303030303030304
+        }
+      },
+      "ci": {
+        "accuracy": {
+          "low": 0.5515463917525774,
+          "high": 0.6275510204081632,
+          "valid_resamples": 1000
+        },
+        "auc": {
+          "low": 0.6638829385317592,
+          "high": 0.7674719518947396,
+          "valid_resamples": 1000
+        },
+        "positive_recall": {
+          "low": 0.9375,
+          "high": 1.0,
+          "valid_resamples": 1000
+        },
+        "negative_recall": {
+          "low": 0.125,
+          "high": 0.2916666666666667,
+          "valid_resamples": 1000
+        },
+        "balanced_accuracy": {
+          "low": 0.5515463917525774,
+          "high": 0.6275510204081632,
+          "valid_resamples": 1000
+        }
+      }
+    },
+    {
+      "dimension": "split",
+      "value": "challenge_B",
+      "n": 194,
+      "n_pos": 97,
+      "n_neg": 97,
+      "accuracy": 0.5876288659793815,
+      "auc": 0.7117653310660007,
+      "positive_recall": 0.9690721649484536,
+      "negative_recall": 0.20618556701030927,
+      "balanced_accuracy": 0.5876288659793815,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 31,
+          "recall": 0.0
+        },
+        "B_same_type_real_title": {
+          "n": 66,
+          "recall": 0.30303030303030304
+        }
+      },
+      "ci": {
+        "accuracy": {
+          "low": 0.5515463917525774,
+          "high": 0.6275510204081632,
+          "valid_resamples": 1000
+        },
+        "auc": {
+          "low": 0.6638829385317592,
+          "high": 0.7674719518947396,
+          "valid_resamples": 1000
+        },
+        "positive_recall": {
+          "low": 0.9375,
+          "high": 1.0,
+          "valid_resamples": 1000
+        },
+        "negative_recall": {
+          "low": 0.125,
+          "high": 0.2916666666666667,
+          "valid_resamples": 1000
+        },
+        "balanced_accuracy": {
+          "low": 0.5515463917525774,
+          "high": 0.6275510204081632,
+          "valid_resamples": 1000
+        }
+      }
+    },
+    {
+      "dimension": "neg_type",
+      "value": "B_binding_swap",
+      "n": 31,
+      "n_pos": 0,
+      "n_neg": 31,
+      "accuracy": 0.0,
+      "auc": null,
+      "positive_recall": null,
+      "negative_recall": 0.0,
+      "balanced_accuracy": null,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 31,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "dimension": "neg_type",
+      "value": "B_same_type_real_title",
+      "n": 66,
+      "n_pos": 0,
+      "n_neg": 66,
+      "accuracy": 0.30303030303030304,
+      "auc": null,
+      "positive_recall": null,
+      "negative_recall": 0.30303030303030304,
+      "balanced_accuracy": null,
+      "negatives_by_type": {
+        "B_same_type_real_title": {
+          "n": 66,
+          "recall": 0.30303030303030304
+        }
+      }
+    },
+    {
+      "dimension": "neg_type",
+      "value": "pos",
+      "n": 97,
+      "n_pos": 97,
+      "n_neg": 0,
+      "accuracy": 0.9690721649484536,
+      "auc": null,
+      "positive_recall": 0.9690721649484536,
+      "negative_recall": null,
+      "balanced_accuracy": null,
+      "negatives_by_type": {}
+    },
+    {
+      "dimension": "category",
+      "value": "BED",
+      "n": 12,
+      "n_pos": 6,
+      "n_neg": 6,
+      "accuracy": 0.5833333333333334,
+      "auc": 0.888888888888889,
+      "positive_recall": 1.0,
+      "negative_recall": 0.16666666666666666,
+      "balanced_accuracy": 0.5833333333333334,
+      "negatives_by_type": {
+        "B_same_type_real_title": {
+          "n": 6,
+          "recall": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "BENCH",
+      "n": 18,
+      "n_pos": 9,
+      "n_neg": 9,
+      "accuracy": 0.6111111111111112,
+      "auc": 0.8024691358024691,
+      "positive_recall": 1.0,
+      "negative_recall": 0.2222222222222222,
+      "balanced_accuracy": 0.6111111111111112,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 5,
+          "recall": 0.0
+        },
+        "B_same_type_real_title": {
+          "n": 4,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "CABINET",
+      "n": 8,
+      "n_pos": 4,
+      "n_neg": 4,
+      "accuracy": 0.5,
+      "auc": 0.6875,
+      "positive_recall": 1.0,
+      "negative_recall": 0.0,
+      "balanced_accuracy": 0.5,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 3,
+          "recall": 0.0
+        },
+        "B_same_type_real_title": {
+          "n": 1,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "CANDLE_HOLDER",
+      "n": 2,
+      "n_pos": 1,
+      "n_neg": 1,
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "positive_recall": 1.0,
+      "negative_recall": 1.0,
+      "balanced_accuracy": 1.0,
+      "negatives_by_type": {
+        "B_same_type_real_title": {
+          "n": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "CLOCK",
+      "n": 2,
+      "n_pos": 1,
+      "n_neg": 1,
+      "accuracy": 0.5,
+      "auc": 1.0,
+      "positive_recall": 1.0,
+      "negative_recall": 0.0,
+      "balanced_accuracy": 0.5,
+      "negatives_by_type": {
+        "B_same_type_real_title": {
+          "n": 1,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "DESK",
+      "n": 20,
+      "n_pos": 10,
+      "n_neg": 10,
+      "accuracy": 0.6,
+      "auc": 0.66,
+      "positive_recall": 1.0,
+      "negative_recall": 0.2,
+      "balanced_accuracy": 0.6,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 4,
+          "recall": 0.0
+        },
+        "B_same_type_real_title": {
+          "n": 6,
+          "recall": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "DRESSER",
+      "n": 6,
+      "n_pos": 3,
+      "n_neg": 3,
+      "accuracy": 0.5,
+      "auc": 1.0,
+      "positive_recall": 1.0,
+      "negative_recall": 0.0,
+      "balanced_accuracy": 0.5,
+      "negatives_by_type": {
+        "B_same_type_real_title": {
+          "n": 3,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "HEADBOARD",
+      "n": 30,
+      "n_pos": 15,
+      "n_neg": 15,
+      "accuracy": 0.5,
+      "auc": 0.6844444444444444,
+      "positive_recall": 1.0,
+      "negative_recall": 0.0,
+      "balanced_accuracy": 0.5,
+      "negatives_by_type": {
+        "B_same_type_real_title": {
+          "n": 15,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "HOME_MIRROR",
+      "n": 28,
+      "n_pos": 14,
+      "n_neg": 14,
+      "accuracy": 0.75,
+      "auc": 0.8316326530612245,
+      "positive_recall": 0.8571428571428571,
+      "negative_recall": 0.6428571428571429,
+      "balanced_accuracy": 0.75,
+      "negatives_by_type": {
+        "B_same_type_real_title": {
+          "n": 14,
+          "recall": 0.6428571428571429
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "PLANTER",
+      "n": 24,
+      "n_pos": 12,
+      "n_neg": 12,
+      "accuracy": 0.625,
+      "auc": 0.7291666666666666,
+      "positive_recall": 1.0,
+      "negative_recall": 0.25,
+      "balanced_accuracy": 0.625,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 4,
+          "recall": 0.0
+        },
+        "B_same_type_real_title": {
+          "n": 8,
+          "recall": 0.375
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "SHELF",
+      "n": 40,
+      "n_pos": 20,
+      "n_neg": 20,
+      "accuracy": 0.5,
+      "auc": 0.6100000000000001,
+      "positive_recall": 0.95,
+      "negative_recall": 0.05,
+      "balanced_accuracy": 0.5,
+      "negatives_by_type": {
+        "B_binding_swap": {
+          "n": 15,
+          "recall": 0.0
+        },
+        "B_same_type_real_title": {
+          "n": 5,
+          "recall": 0.2
+        }
+      }
+    },
+    {
+      "dimension": "category",
+      "value": "VASE",
+      "n": 4,
+      "n_pos": 2,
+      "n_neg": 2,
+      "accuracy": 0.75,
+      "auc": 1.0,
+      "positive_recall": 1.0,
+      "negative_recall": 0.5,
+      "balanced_accuracy": 0.75,
+      "negatives_by_type": {
+        "B_same_type_real_title": {
+          "n": 2,
+          "recall": 0.5
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Threshold was fixed before evaluation; the validation split was not used for selection.",
+    "No non-empty year values in the selected test split(s); year grouping omitted."
+  ],
+  "matched_types": {
+    "challenge_B": {
+      "B_binding_swap": {
+        "n_pos": 31,
+        "n_neg": 31,
+        "n_anchors": 31,
+        "n_clusters": 30,
+        "n_exchanges": null,
+        "cluster": "image_anchor_group",
+        "auc": 0.5525494276795005,
+        "positive_recall": 1.0,
+        "negative_recall": 0.0,
+        "balanced_accuracy": 0.5,
+        "paired_ranking_accuracy": 0.7741935483870968,
+        "paired_ranking_ties": 0,
+        "threshold": 0.15929934,
+        "ci": {
+          "auc": {
+            "low": 0.5286086321621358,
+            "high": 0.5955730142212972,
+            "valid_resamples": 1000
+          },
+          "positive_recall": {
+            "low": 1.0,
+            "high": 1.0,
+            "valid_resamples": 1000
+          },
+          "negative_recall": {
+            "low": 0.0,
+            "high": 0.0,
+            "valid_resamples": 1000
+          },
+          "balanced_accuracy": {
+            "low": 0.5,
+            "high": 0.5,
+            "valid_resamples": 1000
+          },
+          "paired_ranking_accuracy": {
+            "low": 0.6129032258064516,
+            "high": 0.9032258064516129,
+            "valid_resamples": 1000
+          }
+        }
+      },
+      "B_same_type_real_title": {
+        "n_pos": 66,
+        "n_neg": 66,
+        "n_anchors": 66,
+        "n_clusters": 66,
+        "n_exchanges": null,
+        "cluster": "image_anchor_group",
+        "auc": 0.8326446280991736,
+        "positive_recall": 0.9545454545454546,
+        "negative_recall": 0.30303030303030304,
+        "balanced_accuracy": 0.6287878787878788,
+        "paired_ranking_accuracy": 0.9090909090909091,
+        "paired_ranking_ties": 0,
+        "threshold": 0.15929934,
+        "ci": {
+          "auc": {
+            "low": 0.7768365472910929,
+            "high": 0.8840794306703399,
+            "valid_resamples": 1000
+          },
+          "positive_recall": {
+            "low": 0.8939393939393939,
+            "high": 1.0,
+            "valid_resamples": 1000
+          },
+          "negative_recall": {
+            "low": 0.19696969696969696,
+            "high": 0.4090909090909091,
+            "valid_resamples": 1000
+          },
+          "balanced_accuracy": {
+            "low": 0.5831439393939394,
+            "high": 0.6818181818181819,
+            "valid_resamples": 1000
+          },
+          "paired_ranking_accuracy": {
+            "low": 0.8333333333333334,
+            "high": 0.9696969696969697,
+            "valid_resamples": 1000
+          }
+        }
+      }
+    }
+  },
+  "matched_metadata": {
+    "n_resamples": 1000,
+    "seed": 0,
+    "provenance_csv": null,
+    "provenance_sha256": null,
+    "cluster_units": "N1/N2 image_anchor_group; N3 reciprocal_exchange",
+    "paired_ranking_rule": "positive score strictly greater than its own negative; ties fail",
+    "n3_exchanges_by_split": {}
+  }
+}
