@@ -140,7 +140,7 @@ def main():
     ap.add_argument("--pairs-csv", default="docs/mini_version/pairs.csv")
     ap.add_argument("--image-root", default="data/images")
     ap.add_argument("--splits", nargs="+", default=["val", "test"],
-                    help="splits to score; the evaluator needs val (threshold) and test")
+                    help="splits to score; the evaluator needs val (threshold) and test; 'all' keeps every row")
     ap.add_argument("--limit", type=int, help="smoke test on the first N pairs")
     ap.add_argument("--batch-size", type=int, default=32)
     ap.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
@@ -149,7 +149,8 @@ def main():
     args = ap.parse_args()
 
     spec = MODELS[args.model]
-    rows = read_pairs(args.pairs_csv, splits=args.splits, limit=args.limit)
+    splits = None if args.splits == ["all"] else args.splits
+    rows = read_pairs(args.pairs_csv, splits=splits, limit=args.limit)
     device = pick_device(args.device)
     out_csv = args.out_csv or f"scores/{args.model.replace('-', '_')}_zero_shot.csv"
     print(f"model={spec['hf_id']}@{args.revision} family={spec['family']} device={device} pairs={len(rows)}",

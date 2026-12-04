@@ -1,3 +1,17 @@
+## Challenge set (Dec 2026): frozen BLIP / SigLIP / ALIGN
+
+The challenge set is scored with the same frozen setup as the V3 final run: the exact Hugging Face
+revision and ID-val threshold of each model in `configs/wp8_v3_reference_freeze.json`. Nothing is
+trained, and no threshold is chosen on challenge data.
+
+1. Interface check (20 V3 val pairs, no challenge data): `SMOKE=1 bash src/baselines/run_challenge.sh`
+2. Pilot or frozen table: `PAIRS=<dir>/pairs.csv CONFIRM_FROZEN=yes bash src/baselines/run_challenge.sh`
+   - needs columns `pair_id, image_path, text, label, neg_type` (+ `anchor_item_id`, `split` recommended);
+   - images are read from `<dir>/images` (override with `IMAGE_ROOT`); missing ABO `small/` images are downloaded;
+   - writes `scores/challenge/<dir>/<model>_challenge.csv` (`pair_id,score`), `_meta.json` (revision, pairs sha256),
+     `run_record.json`, and a preliminary `_challenge_summary.md` at the frozen threshold.
+3. Official metrics, intervals and paired differences come from the shared evaluator.
+
 # Final V3 references: freeze, then score ID test and OOD (2026-11-21)
 
 Implements `docs/final_evaluation_handoff.md` items 3-4 for the pretrained references
