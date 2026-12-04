@@ -9,6 +9,8 @@ This snapshot hands off the independently reviewable candidates. Jack’s indepe
 
 A preserves each batch’s full candidate manifest, proposed labels and first-review export. Retention required a match on the original and a mismatch on the edit. The separate pilot records document development. B includes its self-recheck, exclusions and the corrected title directions for CB1_040, CB1_049 and CB1_051. For B binding edits both English captions were authored for the image. For the three reversed cases use the human-reviewed labels and text provenance. Sean reviewed and rechecked his own material.
 
+Jane independently answered the same 269 questions. Her [per-question decisions](adjudication/jane_independent_review.csv) are archived for agreement analysis. She and Jack agreed on 217 of 269 questions. Jane’s judgments leave the published visual labels at `6b61818` intact.
+
 ## Independent review
 
 Download [review.html](review.html) and open it locally in a browser with internet access for the ABO images. Give the reviewer the HTML alone. English is authoritative. Chinese translations, optional notes, three decisions and local progress saving are provided. Keep the same browser and local path when resuming. Export the CSV before moving devices. The review IDs and order match the offline package already distributed.
