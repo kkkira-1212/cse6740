@@ -12,7 +12,7 @@ image-and-data package from the [V3 release](https://github.com/kkkira-1212/cse6
 
 ## December challenge evaluation
 
-The [human-reviewed scoring table](data/releases/abo-challenge-reviewed-20261203/) contains 248 image–title pairs. The [review package](data/reviews/abo-challenge-20261203/README.md) contains 270 candidate image–title pairs and a bilingual tool for independent review. The [image-edit diagnostic protocol](docs/image_edit_diagnostic.md) describes Aaron’s proposed companion experiment.
+The [human-reviewed scoring table](data/releases/abo-challenge-reviewed-20261203/) contains 246 image–title rows. The [review package](data/reviews/abo-challenge-20261203/README.md) contains 270 candidate image–title pairs and a bilingual tool for independent review. The [image-edit diagnostic protocol](docs/image_edit_diagnostic.md) describes Aaron’s proposed companion experiment.
 
 ## Historical v2 release and setup
 

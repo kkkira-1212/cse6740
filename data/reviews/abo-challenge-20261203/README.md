@@ -1,6 +1,6 @@
 # December image–title challenge candidates
 
-This snapshot hands off the independently reviewable candidates. Jack’s independent export and the final adjudication are in [adjudication](adjudication/). Use the [reviewed scoring snapshot](../../releases/abo-challenge-reviewed-20261203/) for inference. Keep this evaluation separate from the frozen V3 benchmark. Training, checkpoint selection and threshold selection use the existing ID splits.
+This snapshot hands off the independently reviewable candidates. Jack’s independent export and the earlier adjudications are in [adjudication](adjudication/). [Sean’s final B adjudication](adjudication/ABO_B_final_adjudication.csv) records 31 retained directions, three reversals and one excluded task after comparing the preliminary labels with Jane’s blind review. Its base hash and displayed source IDs identify the exact review inputs. Use the [reviewed scoring snapshot](../../releases/abo-challenge-reviewed-20261203/) for inference. Keep this evaluation separate from the frozen V3 benchmark. Training, checkpoint selection and threshold selection use the existing ID splits.
 
 | Source | Construction | Retained after source review | Pairs |
 |---|---|---:|---:|

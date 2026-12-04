@@ -21,3 +21,5 @@ CB1_089_pos,CB1_089,B,match
 CB1_089_neg,CB1_089,B,match
 CB1_092_pos,CB1_092,B,mismatch
 CB1_092_neg,CB1_092,B,mismatch
+CB1_079_pos,CB1_079,B,exclude_sean_final_adjudication
+CB1_079_neg,CB1_079,B,exclude_sean_final_adjudication

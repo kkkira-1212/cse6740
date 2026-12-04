@@ -12,3 +12,8 @@ configs/clip*.json text eol=lf
 scores/clip*.csv -text
 scores/clip*.md -text
 scores/clip*.json text eol=lf
+
+# Preserve the byte hashes of the reviewed challenge inputs and export.
+data/releases/abo-challenge-reviewed-20261203/pairs.csv text eol=lf
+data/releases/abo-challenge-reviewed-20261203/image_manifest.csv text eol=lf
+data/reviews/abo-challenge-20261203/adjudication/ABO_B_final_adjudication.csv -text
