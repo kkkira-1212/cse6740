@@ -1,4 +1,4 @@
-"""Score frozen V3 CLIP selections on ID val/test or adopted ABO OOD."""
+"""Score frozen V3 CLIP selections on ID val/test or adopted ABO OOD and challenge tables."""
 import argparse
 import csv
 import hashlib
@@ -17,6 +17,9 @@ ROOT = Path(__file__).resolve().parents[2]
 OOD = ROOT / "data/releases/abo-ood-v3-20261115-candidate"
 
 
+CHALLENGE = ROOT / "data/releases/abo-challenge-reviewed-20261203"
+
+
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
@@ -33,6 +36,9 @@ def read_pairs(path, splits):
 def verify(manifest, dataset):
     pairs = ROOT / manifest["pairs_csv"] if dataset != "ood" else OOD / "eval_pairs.csv"
     expected = manifest["pairs_sha256"] if dataset != "ood" else json.loads((OOD / "evaluation_freeze.json").read_text())["sha256"]["eval_pairs.csv"]
+    if dataset == "challenge":
+        pairs = CHALLENGE / "pairs.csv"
+        expected = json.loads((CHALLENGE / "manifest.json").read_text())["sha256"]["pairs.csv"]
     if digest(pairs) != expected:
         raise ValueError("pair table hash differs from freeze")
     for entry in manifest["models"]:
@@ -97,7 +103,7 @@ def score_one(entry, rows, image_root, device, dataset, pairs, output_dir, toler
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--dataset", choices=("val", "id", "ood"), required=True)
+    parser.add_argument("--dataset", choices=("val", "id", "ood", "challenge"), required=True)
     parser.add_argument("--device", choices=("auto", "mps", "cpu", "cuda"), default="auto")
     parser.add_argument("--output-dir", default="scores/v3_final")
     parser.add_argument("--tolerance", type=float, default=1e-5)
@@ -105,8 +111,12 @@ def main():
     manifest = json.loads((ROOT / "configs/clip_v3_final_selection.json").read_text())
     pairs = verify(manifest, args.dataset)
     splits = {"val"} if args.dataset == "val" else {"test"} if args.dataset == "id" else {"ood_near", "ood_far"}
+    if args.dataset == "challenge":
+        splits = {"challenge"}
     rows = read_pairs(pairs, splits)
     image_root = ROOT / "data/releases/abo-home-v2-20261103/images" if args.dataset != "ood" else OOD / "images"
+    if args.dataset == "challenge":
+        image_root = CHALLENGE / "images"
     if any(not (image_root / row["image_path"]).is_file() for row in rows):
         raise FileNotFoundError("dataset images are incomplete")
     device = args.device

@@ -1,0 +1,11 @@
+review_id,pair_id,group_id,image_path,text,proposed_label,perturbation_type,review_status
+P01,B075HWDT2Z_original,home_03d072ffec3ef46e,images/B075HWDT2Z.jpg,"Amazon Brand – Rivet Modern Geometric Pattern Decorative Stoneware Vase, Large Centerpiece, 12.25""H, White",1,original,pending_independent_review
+P02,B075HWDT2Z_edited,home_03d072ffec3ef46e,images/B075HWDT2Z.jpg,"Amazon Brand – Rivet Modern Geometric Pattern Decorative Stoneware Vase, Large Centerpiece, 12.25""H, Black",0,replace_color,pending_independent_review
+P03,B078JGYJTG_original,home_09b7255f05bc105d,images/B078JGYJTG.jpg,"Amazon Brand – Stone & Beam Modern Ceramic Home Decor Flower Vase - 11.75 Inch, Coral White Tan",1,original,pending_independent_review
+P04,B07B8NZMZF_edited,home_a8c3ae49ff07522b,images/B07B8NZMZF.jpg,"Amazon Brand – Stone & Beam Vintage Farmhouse Style Decorative Metal Wall Clock - 32 Inches, White",0,replace_color,pending_independent_review
+P05,B075YLKBB9_original,home_5ce7fa9bd563b92c,images/B075YLKBB9.jpg,"Amazon Brand – Stone & Beam Modern Rustic Red Barn Photo - 18 x 22 Inch Frame, Rustic Brown",1,original,pending_independent_review
+P06,B075YLKBB9_edited,home_5ce7fa9bd563b92c,images/B075YLKBB9.jpg,"Amazon Brand – Stone & Beam Modern Rustic Blue Barn Photo - 18 x 22 Inch Frame, Rustic Brown",0,replace_color,pending_independent_review
+P07,B07B8NZMZF_original,home_a8c3ae49ff07522b,images/B07B8NZMZF.jpg,"Amazon Brand – Stone & Beam Vintage Farmhouse Style Decorative Metal Wall Clock - 32 Inches, Black",1,original,pending_independent_review
+P08,B07QHL59FH_original,home_95732b278477ce29,images/B07QHL59FH.jpg,"Amazon Brand – Rivet Rustic Cross-Patterned Stoneware Planter, 8.85""H, White and Gray",1,original,pending_independent_review
+P09,B078JGYJTG_edited,home_09b7255f05bc105d,images/B078JGYJTG.jpg,"Amazon Brand – Stone & Beam Modern Ceramic Home Decor Flower Vase - 11.75 Inch, Coral Black Tan",0,replace_color,pending_independent_review
+P10,B07QHL59FH_edited,home_95732b278477ce29,images/B07QHL59FH.jpg,"Amazon Brand – Rivet Rustic Cross-Patterned Stoneware Planter, 8.85""H, Black and Gray",0,replace_color,pending_independent_review

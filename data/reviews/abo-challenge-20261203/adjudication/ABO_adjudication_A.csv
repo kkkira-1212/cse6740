@@ -1,0 +1,13 @@
+source,candidate_id,group_id,pair_id,title,source_label,jack_decision,adjudicated_decision,note,decision_origin
+A,B0842LM2DN,home_6be100177e312993,F1-a4e3dbee743dc9,"Amazon Brand – Stone & Beam Large Windowpane Footed Stoneware Planter, 9.25""H, Cloud Dancer White",1,uncertain,match,,adjudicated
+A,B0842LM2DN,home_6be100177e312993,F1-e6edbd36fe1644,"Amazon Brand – Stone & Beam Large Windowpane Footed Stoneware Planter, 9.25""H, Navy Blue",0,mismatch,mismatch,,prior_agreement
+A,B06Y3564YR,home_cf1b1a11d949c0b9,F1-682c4006dbffc5,"AmazonBasics Room Darkening Blackout Window Curtains with Tie Backs Set, 52"" x 63"", Navy Blue",0,mismatch,mismatch,,prior_agreement
+A,B06Y3564YR,home_cf1b1a11d949c0b9,F1-0558945f3162ca,"AmazonBasics Room Darkening Blackout Window Curtains with Tie Backs Set, 52"" x 63"", Taupe",1,mismatch,mismatch,,adjudicated
+A,B075HWMCDD,home_475871b3af7354b9,F1-0674de2749c130,"Amazon Brand – Rivet Circular Wall Mount Vase, 7""H, Modern Earthenware, Grey",0,match,mismatch,,adjudicated
+A,B075HWMCDD,home_475871b3af7354b9,F1-d9c05b576bc6a9,"Amazon Brand – Rivet Triangular Wall Mount Vase, 7""H, Modern Earthenware, Grey",1,match,match,,prior_agreement
+A,B07GDYVV9M,challenge_a3d5cd1237d27124,F2-6b42598ff6ddf0,"Amazon Brand - Rivet Oval Coffee Table with Solid Wood Legs, 105 x 60 x 37cm, MDF with Walnut Veneer/Solid Beech Wood",0,match,mismatch,,adjudicated
+A,B07GDYVV9M,challenge_a3d5cd1237d27124,F2-37e314fecdfacf,"Amazon Brand - Rivet Triangular Coffee Table with Solid Wood Legs, 105 x 60 x 37cm, MDF with Walnut Veneer/Solid Beech Wood",1,match,match,,prior_agreement
+A,B07RMYYLWY,challenge_c274438794ad3159,F2-3a7a42b8a98ca6,"AmazonBasics - Coffee Table with 1-Sliding Door, 110 x 55 x 40 cm, Brown/Black",1,match,match,,prior_agreement
+A,B07RMYYLWY,challenge_c274438794ad3159,F2-95b3abde037cd1,"AmazonBasics - Coffee Table with 2-Sliding Doors, 110 x 55 x 40 cm, Brown/Black",0,uncertain,mismatch,,adjudicated
+A,B07K7K4CBJ,challenge_faf08bb99576b335,F2-929cd5e8ea2108,Alkove - Hayes - Modern Straight Bench with Padded Seat,0,match,match,,adjudicated
+A,B07K7K4CBJ,challenge_faf08bb99576b335,F2-b13f38bc97c557,Alkove - Hayes - Modern Corner Bench with Padded Seat,1,match,match,,prior_agreement

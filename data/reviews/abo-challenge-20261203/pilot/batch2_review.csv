@@ -1,0 +1,13 @@
+reviewer,review_id,pair_id,group_id,title,decision,visible_evidence
+Kira,B2-01,B07HSGP6C5_original,home_d0198f20166bfb80,"Amazon Brand – Stone & Beam Emerick Rustic Cylinder Hurricane Decor with Glass Vase Holder - Set of 3, Brown and White",match,
+Kira,B2-02,B07QHL8W81_edited,home_b62ef9db7aa34bdf,"Amazon Brand – Rivet Modern Stoneware Vases, 3-Piece Set, 5.2""H, White and Blue-Green",mismatch,
+Kira,B2-03,B07B8JXS7N_edited,home_61cfc9136d91caa9,"Amazon Brand – Rivet Modern Metal Wall Mounted Triangle Tealight Candle Holder Decor - 11.5""H, Gold",mismatch,
+Kira,B2-04,B073P1WWTQ_original,home_1fb1af49be96285f,"Amazon Brand – Stone & Beam Modern Ferris Wheel Photo Wall Art, Silver Colored Frame, 22"" x 18""",match,
+Kira,B2-05,B07QC8CGK5_edited,home_4403858197c80a36,"Amazon Brand – Rivet Mid-Century Stoneware Planter with Wood Stand, 8.27""H, Light Pink Ombre",mismatch,
+Kira,B2-06,B07B8NSY3Z_original,home_ebd62042f2b3f272,"Amazon Brand – Stone & Beam Large Battery Operated Square Art Deco Wood Wall Clock - 27 Inch, White",match,
+Kira,B2-07,B07HSGP6C5_edited,home_d0198f20166bfb80,"Amazon Brand – Stone & Beam Emerick Rustic Cylinder Hurricane Decor with Glass Vase Holder - Set of 2, Brown and White",mismatch,
+Kira,B2-08,B07QHL8W81_original,home_b62ef9db7aa34bdf,"Amazon Brand – Rivet Modern Stoneware Vases, 2-Piece Set, 5.2""H, White and Blue-Green",match,
+Kira,B2-09,B07B8JXS7N_original,home_61cfc9136d91caa9,"Amazon Brand – Rivet Modern Metal Wall Mounted Hexagon Tealight Candle Holder Decor - 11.5""H, Gold",match,
+Kira,B2-10,B073P1WWTQ_edited,home_1fb1af49be96285f,"Amazon Brand – Stone & Beam Modern Ferris Wheel Photo Wall Art, Gold Colored Frame, 22"" x 18""",mismatch,
+Kira,B2-11,B07QC8CGK5_original,home_4403858197c80a36,"Amazon Brand – Rivet Mid-Century Stoneware Planter with Wood Stand, 8.27""H, Light Green Ombre",match,
+Kira,B2-12,B07B8NSY3Z_edited,home_ebd62042f2b3f272,"Amazon Brand – Stone & Beam Large Battery Operated Round Art Deco Wood Wall Clock - 27 Inch, White",mismatch,

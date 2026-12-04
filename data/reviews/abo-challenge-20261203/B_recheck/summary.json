@@ -1,0 +1,27 @@
+{
+  "status": "ONE_REVIEWER_WITH_SELF_RECHECK_NOT_TEAM_FROZEN",
+  "candidates": 100,
+  "retained_anchors": 97,
+  "retained_heuristic_groups": 96,
+  "pairs": 194,
+  "as_proposed": 94,
+  "direction_corrected": 3,
+  "direction_corrected_ids": [
+    "CB1_040",
+    "CB1_049",
+    "CB1_051"
+  ],
+  "excluded_ids": [
+    "CB1_034",
+    "CB1_038",
+    "CB1_056"
+  ],
+  "counts": {
+    "B_binding_swap": 31,
+    "B_same_type_real_title": 66
+  },
+  "reviewer": "Sean",
+  "review_sha256": "8696889036b672bc2b7dbcf3cedb05352099b078f464d37323f214abd69c3a2d",
+  "remaining_to_100_heuristic_groups": 4,
+  "note": "Labels follow explicit human match/mismatch decisions, including three reversed directions. Image and text content unchanged. Same reviewer self-recheck is not independent cross-review; grouping remains heuristic."
+}

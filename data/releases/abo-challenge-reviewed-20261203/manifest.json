@@ -1,0 +1,54 @@
+{
+  "status": "annotation_complete_model_exposure_pending",
+  "split": "challenge",
+  "n_pairs": 246,
+  "n_tasks": 123,
+  "n_images": 121,
+  "n_product_groups": 119,
+  "reversed_candidates": [
+    "CB1_040",
+    "CB1_045",
+    "CB1_049",
+    "CB1_051",
+    "CB1_057",
+    "CB1_069"
+  ],
+  "sha256": {
+    "pairs.csv": "b7af56a89529d2e76e168d1845ba15c83a7a252f4de6773a0712594767d8f176",
+    "image_manifest.csv": "f82cfc53e57a2aea720ad0b9ade4ebbc38fca2fea463e4ed198f4c7f3deb8261"
+  },
+  "n_tasks_by_source": {
+    "A": 36,
+    "B": 87
+  },
+  "n_tasks_by_perturbation": {
+    "B_binding_swap": 31,
+    "B_same_type_real_title": 56,
+    "armrests": 1,
+    "backrest": 1,
+    "color": 17,
+    "count": 12,
+    "shape": 5
+  },
+  "final_b_adjudication": {
+    "reviewer": "Sean / Yichi",
+    "receipt": "../../reviews/abo-challenge-20261203/adjudication/ABO_B_final_adjudication.csv",
+    "receipt_sha256": "b52612b4a109ad5cb14d5639eecb84c18344864b4eb91564afc45adc6271a8a8",
+    "previous_pairs_sha256": "a5d3488d5c88fb33748bf681c750af7a42e95ee0726209d6fcea3b0cb424545d",
+    "review_queue_id": "eed7795ec76b2ac8d507ef71c836cb86a8e97fcdda3fc8a9a79a4c492d350afb",
+    "n_tasks_reviewed": 35,
+    "decisions": {
+      "exclude": 1,
+      "retain": 31,
+      "reverse": 3
+    },
+    "newly_reversed_candidates": [
+      "CB1_040",
+      "CB1_045",
+      "CB1_069"
+    ],
+    "newly_excluded_candidates": [
+      "CB1_079"
+    ]
+  }
+}

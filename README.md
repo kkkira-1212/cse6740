@@ -10,6 +10,10 @@ QC limitations and handoff instructions. The reviewed pairs retain the existing
 `abo-home-reciprocal-v3-candidate` storage/version identity. Download the full
 image-and-data package from the [V3 release](https://github.com/kkkira-1212/cse6740/releases/tag/abo-home-v3-20261115).
 
+## December challenge evaluation
+
+**[Jack, Jane and Aaron: scoring handoff and commands](data/releases/abo-challenge-reviewed-20261203/README.md)** · 246 reviewed image–title rows, 123 tasks, 121 photos, 119 product groups. Use the data at commit `6b61818` and the integrated scoring tools on main. The [review history](data/reviews/abo-challenge-20261203/README.md), [B-only preliminary experiment](docs/challenge-b-20261203.md) and [image-edit diagnostic proposal](docs/image_edit_diagnostic.md) document separate stages.
+
 ## Historical v2 release and setup
 
 **[ABO Furniture + Decor v2 — 2026-11-03](https://github.com/kkkira-1212/cse6740/releases/tag/abo-home-v2-20261103)** is available for preliminary experiments and human N2 review. It contains **3,335 image anchors and 6,670 image–title pairs** across 10 retained furniture/decor types.
