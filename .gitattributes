@@ -12,3 +12,7 @@ configs/clip*.json text eol=lf
 scores/clip*.csv -text
 scores/clip*.md -text
 scores/clip*.json text eol=lf
+
+# Preserve exact bytes for the B-only validation replay and scoring freeze.
+data/reviews/challenge-b-20261203/reference_val_scores/*.csv text eol=lf
+scores/challenge_b_20261203/run_freeze.json text eol=lf

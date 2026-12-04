@@ -2,7 +2,7 @@
 
 Sean completed B construction, visual review and self-recheck. The retained B subset contains **97 image anchors in 96 heuristic product groups / 194 pairs**: 31 component-attribute binding swaps and 66 same-type real-title mismatches. Three candidate directions were corrected according to the submitted human judgments; three candidates were excluded. Both submitted review exports are preserved.
 
-The collaborator reports that A+B has now been combined and deduplicated to approximately **270 products**, and assigned to another reviewer. That combined table and completed independent review have **not** been received or verified here. These files and scores describe **B only**, not the final merged team benchmark. The 96-group B count is accepted for this handoff; do not add outcome-selected examples to fill a quota.
+The [A+B review package in PR #25](https://github.com/kkkira-1212/cse6740/pull/25) contains **270 source image–title rows** (76 A + 194 B), **269 distinct blind-review questions**, **133 distinct photos** and **131 provisional product groups**. The files and scores in this handoff cover the earlier B-only snapshot of **194 rows, 97 anchors and 96 heuristic product groups**.
 
 ## Data and review evidence
 
@@ -49,8 +49,8 @@ python src/eval/challenge_b_report.py \
   --results-dir scores/challenge_b_20261203_rerun
 ```
 
-Scoring refuses existing output scores, checks the frozen input and validation-reference hashes, and requires successful ID-val replay. Reporting reuses the shared evaluator and adds precision, strict paired ranking and product-cluster intervals. It can also summarize the checked-in scores with `--results-dir scores/challenge_b_20261203`.
+Scoring writes the exact run freeze to the results directory for the reporting command. Models sharing a directory must use identical freeze bytes. Scoring also refuses existing output scores, checks the frozen input and validation-reference hashes, and requires successful ID-val replay. Reporting reuses the shared evaluator and adds precision, strict paired ranking and product-cluster intervals. It can also summarize the checked-in scores with `--results-dir scores/challenge_b_20261203`.
 
 ## Remaining team handoff
 
-Record the independent reviewer decisions, preserve A+B merge/dedup provenance, check text-only shortcuts on the merged set, and freeze its manifest. Jack/Jane/Aaron can then score and report the same final population. The B-only preliminary results must remain attributable to their original hash and must not be relabeled as results for approximately 270 products.
+PR #25 tracks the A+B review, adjudication and merge provenance. Confirm model eligibility before freezing the common evaluation population. Jack, Jane and Aaron can then score and report that same population. The B-only preliminary results remain tied to their original input hash.

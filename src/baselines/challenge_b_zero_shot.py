@@ -1,6 +1,7 @@
 """Replay frozen V3 validation and score the reviewed 2026-12-03 B subset."""
 import argparse,csv,gc,hashlib,json,os,sys,time
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'src/baselines'))
@@ -12,17 +13,33 @@ def save(path,rows,scores):
  if set(scores)!={r['pair_id'] for r in rows}:raise ValueError('Incomplete score IDs')
  with path.open('w',newline='') as f:
   w=csv.writer(f);w.writerow(['pair_id','score']);w.writerows((r['pair_id'],f'{scores[r["pair_id"]]:.8f}') for r in rows)
+def save_run_freeze(output_dir, freeze_bytes):
+    destination = output_dir / "run_freeze.json"
+    # Publish complete bytes without replacing a freeze from another model run.
+    with TemporaryDirectory(dir=output_dir) as directory:
+        staged = Path(directory) / destination.name
+        staged.write_bytes(freeze_bytes)
+        try:
+            os.link(staged, destination)
+        except FileExistsError:
+            if destination.read_bytes() != freeze_bytes:
+                raise ValueError(f"Run freeze differs from {destination}") from None
+
+
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--model',choices=['all','clip_b32','siglip_b16','blip_itm_b','align_b'],default='all');p.add_argument('--image-root',type=Path,default=ROOT/'data/challenge-b-20261203/images');p.add_argument('--val-image-root',type=Path,default=ROOT/'data/releases/abo-home-v2-20261103/images');p.add_argument('--output-dir',type=Path,default=ROOT/'scores/challenge_b_20261203_rerun');p.add_argument('--device',choices=['auto','cpu','mps','cuda'],default='auto');p.add_argument('--cache-dir',default=None);a=p.parse_args()
  import torch
  from transformers import AutoModel,AutoProcessor,BlipForImageTextRetrieval
  os.environ.setdefault('TOKENIZERS_PARALLELISM','false')
- freeze=json.loads((ROOT/'scores/challenge_b_20261203/run_freeze.json').read_text());pairs_path=ROOT/'data/reviews/challenge-b-20261203/pairs.csv'
+ freeze_bytes=(ROOT/'scores/challenge_b_20261203/run_freeze.json').read_bytes()
+ freeze=json.loads(freeze_bytes);pairs_path=ROOT/'data/reviews/challenge-b-20261203/pairs.csv'
  if hashlib.sha256(pairs_path.read_bytes()).hexdigest()!=freeze['evaluation_pairs_sha256']:raise ValueError('Challenge pairs changed after freeze')
  challenge=read(pairs_path);val=[r for r in read(ROOT/'data/releases/abo-home-reciprocal-v3-candidate/pairs.csv') if r['split']=='val']
  if any(not (a.image_root/r['image_path']).is_file() for r in challenge) or any(not (a.val_image_root/r['image_path']).is_file() for r in val):raise FileNotFoundError('Missing challenge or original ID-val images')
  device=('cuda' if torch.cuda.is_available() else 'mps' if torch.backends.mps.is_available() else 'cpu') if a.device=='auto' else a.device
- a.output_dir.mkdir(parents=True,exist_ok=True);torch.set_num_threads(4)
+ a.output_dir.mkdir(parents=True,exist_ok=True)
+ save_run_freeze(a.output_dir,freeze_bytes)
+ torch.set_num_threads(4)
  for entry in freeze['models']:
   name=entry['name']
   if a.model not in ['all',name]:continue
