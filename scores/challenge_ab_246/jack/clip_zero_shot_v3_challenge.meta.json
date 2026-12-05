@@ -1,0 +1,18 @@
+{
+  "name": "clip_zero_shot_v3",
+  "dataset": "challenge",
+  "splits": [
+    "challenge"
+  ],
+  "pairs": 246,
+  "pairs_sha256": "b7af56a89529d2e76e168d1845ba15c83a7a252f4de6773a0712594767d8f176",
+  "scores_sha256": "370e4b4d12a46cb39e88df8e7a328304cbac91ba1ebdef24df246abf134d9744",
+  "selection_manifest_sha256": "965438d406352f71ab027bc0fa4f77e6a85b3f85e4b006c514131f3a952fdbb9",
+  "checkpoint_sha256": null,
+  "threshold": 0.28604528,
+  "model_id": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "device": "cpu",
+  "elapsed_seconds": 3.603128375019878,
+  "val_max_abs_error": null
+}

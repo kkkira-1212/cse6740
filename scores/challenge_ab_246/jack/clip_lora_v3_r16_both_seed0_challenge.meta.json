@@ -1,0 +1,18 @@
+{
+  "name": "clip_lora_v3_r16_both_seed0",
+  "dataset": "challenge",
+  "splits": [
+    "challenge"
+  ],
+  "pairs": 246,
+  "pairs_sha256": "b7af56a89529d2e76e168d1845ba15c83a7a252f4de6773a0712594767d8f176",
+  "scores_sha256": "67493c09c459b373baf75c835910e350846ddf0b0e642314de7cff7adb74ae3c",
+  "selection_manifest_sha256": "965438d406352f71ab027bc0fa4f77e6a85b3f85e4b006c514131f3a952fdbb9",
+  "checkpoint_sha256": "706c4db12e06c240b14a2a323a02b5d0ea77390d4905ae5963a779ad066d1cab",
+  "threshold": 0.36369967,
+  "model_id": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "device": "cpu",
+  "elapsed_seconds": 2.7338199999649078,
+  "val_max_abs_error": null
+}
