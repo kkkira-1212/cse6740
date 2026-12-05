@@ -1,0 +1,10 @@
+{
+  "code_commit": "4c727b7fc456ba1143fa25bbaaa5eb40f7dc42db",
+  "pairs_csv": "data/releases/abo-challenge-reviewed-20261203/pairs.csv",
+  "pairs_sha256": "b7af56a89529d2e76e168d1845ba15c83a7a252f4de6773a0712594767d8f176",
+  "started_utc": "2026-12-05T17:43:16.270745+00:00",
+  "torch": "2.14.1",
+  "transformers": "5.21.0",
+  "mps": true,
+  "platform": "macOS-26.4.1-arm64-arm-64bit"
+}

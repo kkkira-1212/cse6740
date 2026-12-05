@@ -1,0 +1,20 @@
+{
+  "model_key": "blip-itm-b",
+  "hf_id": "Salesforce/blip-itm-base-coco",
+  "revision": "bed8ad38cb2d04a5a4bdf2d071b3c3c0a4aa724c",
+  "family": "itm",
+  "score": "softmax P(match) from ITM head",
+  "n_params": 223744258,
+  "device": "mps",
+  "seconds": 45.7,
+  "pairs_csv": "data/releases/abo-challenge-reviewed-20261203/pairs.csv",
+  "splits": [
+    "all"
+  ],
+  "n_pairs": 246,
+  "torch": "2.14.1",
+  "transformers": "5.21.0",
+  "resolved_commit": "bed8ad38cb2d04a5a4bdf2d071b3c3c0a4aa724c",
+  "pairs_sha256": "b7af56a89529d2e76e168d1845ba15c83a7a252f4de6773a0712594767d8f176",
+  "dataset_version": "abo-challenge-reviewed-20261203"
+}
